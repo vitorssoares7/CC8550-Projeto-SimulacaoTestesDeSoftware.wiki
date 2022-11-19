@@ -10,8 +10,8 @@ Vitor Soares - 22.119.043-2
 [Diagrama de Domínio](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-dom%C3%ADnio)<br /> 
 [Diagrama de Classes](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-classes)<br />
 [Diagrama de Casos de Uso](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-casos-de-uso)<br />
-[Diagrama de Colaboração](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-colabora%C3%A7%C3%B5es)<br />
-[Diagrama de Entidades](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-relacionamento-banco-de-dados)
+[Diagrama de Colaboração](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-colabora%C3%A7%C3%A3o)<br />
+[Diagrama de Entidades](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Diagramas#diagrama-de-entidades)
 
 ## Especificação de Requisitos
 
