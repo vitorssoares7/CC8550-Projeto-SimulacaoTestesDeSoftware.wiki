@@ -30,6 +30,8 @@ Durante as entrevistas foram encontrados os seguites Stakeholders:
 | RNF                      | Requisito Não Funcional                                                           |
 | Banco de Dados Embarcado | Banco de dados embutido na aplicação, sem a necessidade de uma instalação à parte |
 | GUI                      | Interface Gráfica de Usuário (Graphic User Interface)                             |
+| E                        | Alta prioridade                                                                   |
+| H                        | Baixa prioridade                                                                  |
 
 # 2. RESTRIÇÕES 
 
