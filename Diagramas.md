@@ -8,7 +8,7 @@
 
 # Diagrama de Casos de Uso
 
-![Diagrama de Casos de Uso](https://user-images.githubusercontent.com/57197419/202866051-ae8366fd-4296-4d4e-a91e-577c1a7d6635.PNG)
+![CasosDeUsoJudocas](https://user-images.githubusercontent.com/57197419/202870002-ebc4c189-8716-43ef-8a84-bd83a66ab68c.png)
 
 # Diagrama de Colaboração
 
