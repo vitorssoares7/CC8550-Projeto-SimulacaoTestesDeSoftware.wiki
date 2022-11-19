@@ -1,3 +1,8 @@
+# Integrantes
+
+Bruno Osse Brigide - 22.119.047-3
+Vitor dos Santos e Silva Soares - 22.119.043-2
+
 # 1 - Introdução
 
 ## 1.1 - Propósito
