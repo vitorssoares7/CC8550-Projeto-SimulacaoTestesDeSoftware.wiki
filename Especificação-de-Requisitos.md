@@ -167,9 +167,37 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 
 Este Sistema não demanda grande capacidade de processamento
 
+## 5.1 Usabilidade
+
 | Cód. do Requisito | Descrição |
 |-------------------|-----------|
-| E1-101            | jklç      |
-|                   |           |
-|                   |           |
-|                   |           |
+| E1-1              |           |
+| E3-1              |           |
+| E4-1              |           |
+| E6-1              |           |
+| E7-1              |           |
+| E9-1              |           |
+
+## 5.2 Confiabilidade
+
+| Cód. do Requisito | Descrição |
+|-------------------|-----------|
+| E1-2              |           |
+| E3-2              |           |
+| E4-2              |           |
+| E6-2              |           |
+| E7-2              |           |
+
+## 5.3 Performance
+
+| Cód. do Requisito | Descrição |
+|-------------------|-----------|
+| E2-1              |           |
+| E5-1              |           |
+| E8-1              |           |
+
+## 5.4 Integridade de Dados
+
+| Cód. do Requisito | Descrição |
+|-------------------|-----------|
+| E9-2              |           |
