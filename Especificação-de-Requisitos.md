@@ -134,31 +134,34 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 | E1-1              | O Sistema deve permitir ao Secretário inserir alunos a partir de dados cadastrais fornecidos por estes                                                  |
 | E1-2              | O Sistema deve permitir ao Secretário selecionar em listas suspensas, um professor e uma entidade associados ao aluno                                   |
 | E1-3              | No ato do cadastro o sistema deve gerar o número de registro deste aluno na federação                                                                   |
-| E1-4              | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11)                                                        |
+| E1-4              | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito H14)                                                         |
 | E2-1              | O Sistema deve permitir ao Secretário atualizar os dados de alunos cadastrados no sistema                                                               |
-| E2-2              | O Sistema deve obter os dados de alunos através de busca (Requisito E3)                                                                                 |
-| E3-1              | O Sistema deve permitir ao Secretário buscar dados de alunos a partir de seu número de registro da federação ou através de seu nome                     |
-| E3-2              | O Sistema deve retornar uma lista com todos os alunos cadastrados, caso os campos de numero de registro e nome de aluno estejam vazios                  |
-| E4-1              | O Sistema deve permitir ao Secretário inserir professores a partir de dados cadastrais fornecidos por estes                                             |
-| E4-2              | Caso o professor já esteja cadastrado como aluno, o Sistema deve buscar os dados deste aluno e popular o formulário de cadastro do professor            |
-| E4-3              | O Sistema deve permitir ao Secretário adicionar entidades relacionadas a este professor (as entidades deve ser previamente cadastradas – Requisito E-7) |
-| E4-4              | No ato do cadastro o sistema deve gerar o número de registro deste Professor na federação                                                               |
-| E4-5              | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito E-11)                                                        |
-| E5-1              | O Sistema deve permitir ao Secretário atualizar os dados de professores cadastrados no sistema                                                          |
-| E5-2              | O Sistema deve obter os dados de professores através de busca (Requisito E6)                                                                            |
-| E6-1              | O Sistema deve permitir ao Secretário buscar dados de professores a partir de seu número de registro da federação ou através de seu nome                |
-| E6-2              | O Sistema deve retornar uma lista com todos os professores cadastrados, caso os campos de numero de registro e nome de aluno estejam vazios             |
-| E7-1              | O Sistema deve permitir ao Secretário inserir entidades que serão mostradas em nas telas de alunos e professores (Requisitos E1 e E4)                   |
-| E8-1              | O Sistema deve permitir ao Secretário atualizar os dados de entidades cadastradas no sistema                                                            |
-| E8-2              | O Sistema deve obter os dados de entidades através de busca (Requisito E9)                                                                              |
-| E9-1              | O Sistema deve permitir ao Secretário buscar dados de entidades através do nome da entidade                                                             |
-| E9-2              | Caso o Secretário não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas                                         |
-| E10-1             | O Sistema deve permitir ao Secretário visualizar e imprimir relatórios de alunos, professores e entidades cadastrados no sistema                        |
-| E12-1             | O Sistema deve emitir a carteira de filiado após o cadastro (Requisitos E1 e E4)                                                                        |
-| E12-2             | O Sistema deve emitir outras vias da carteira de filiado, caso o filiado solicite                                                                       |
-| E12-3             | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados                           |
-| H13-1             | Permite a emissão de lista do filiados que aniversariam no mês corrente                                                                                 |
-| H13-2             | O Secretário pode também escolher o mês, do qual deseja obter a lista de aniversariantes                                                                |
+| E2-2              | O Sistema deve obter os dados de alunos através de busca (Requisito E4)                                                                                 |
+| E3-1              | O Sistema deve permitir ao Secretário apagar dados de alunos a partir de seu número de registro da federação ou através de seu nome                     |
+| E4-1              | O Sistema deve permitir ao Secretário buscar dados de alunos a partir de seu número de registro da federação ou através de seu nome                     |
+| E4-2              | O Sistema deve retornar uma lista com todos os alunos cadastrados, caso os campos de numero de registro e nome de aluno estejam vazios                  |
+| E5-1              | O Sistema deve permitir ao Secretário inserir professores a partir de dados cadastrais fornecidos por estes                                             |
+| E5-2              | Caso o professor já esteja cadastrado como aluno, o Sistema deve buscar os dados deste aluno e popular o formulário de cadastro do professor            |
+| E5-3              | O Sistema deve permitir ao Secretário adicionar entidades relacionadas a este professor (as entidades deve ser previamente cadastradas – Requisito E9)  |
+| E5-4              | No ato do cadastro o sistema deve gerar o número de registro deste Professor na federação                                                               |
+| E5-5              | Após o cadastro de novo aluno o Sistema deve emitir a carteira de filiado deste (Requisito H14)                                                         |
+| E6-1              | O Sistema deve permitir ao Secretário atualizar os dados de professores cadastrados no sistema                                                          |
+| E6-2              | O Sistema deve obter os dados de professores através de busca (Requisito E8)                                                                            |
+| E7-1              | O Sistema deve permitir ao Secretário apagar dados de professores a partir de seu número de registro da federação ou através de seu nome                |
+| E8-1              | O Sistema deve permitir ao Secretário buscar dados de professores a partir de seu número de registro da federação ou através de seu nome                |
+| E8-2              | O Sistema deve retornar uma lista com todos os professores cadastrados, caso os campos de numero de registro e nome de aluno estejam vazios             |
+| E9-1              | O Sistema deve permitir ao Secretário inserir entidades que serão mostradas em nas telas de alunos e professores (Requisitos E1 e E5)                   |
+| E10-1             | O Sistema deve permitir ao Secretário atualizar os dados de entidades cadastradas no sistema                                                            |
+| E10-2             | O Sistema deve obter os dados de entidades através de busca (Requisito E11)                                                                             |
+| E11-1             | O Sistema deve permitir ao Secretário apagar dados de entidades a partir de seu número de registro ou através de seu nome                               |
+| E12-1             | O Sistema deve permitir ao Secretário buscar dados de entidades através do nome da entidade                                                             |
+| E12-2             | Caso o Secretário não forneça um nome no campo de busca, o Sistema deve retornar todas as entidades cadastradas                                         |
+| H13-1             | O Sistema deve permitir ao Secretário visualizar e imprimir relatórios de alunos, professores e entidades cadastrados no sistema                        |
+| H14-1             | O Sistema deve emitir a carteira de filiado após o cadastro (Requisitos E1 e E5)                                                                        |
+| H14-2             | O Sistema deve emitir outras vias da carteira de filiado, caso o filiado solicite                                                                       |
+| H14-3             | Somente serão emitidas outras vias da carteira de filiado em casos onde se comprove a perda, roubo ou ilegibilidade dos dados                           |
+| H15-1             | Permite a emissão de lista do filiados que aniversariam no mês corrente                                                                                 |
+| H15-2             | O Secretário pode também escolher o mês, do qual deseja obter a lista de aniversariantes                                                                |
 
 # 5. REQUISITOS NÃO-FUNCIONAIS
 
