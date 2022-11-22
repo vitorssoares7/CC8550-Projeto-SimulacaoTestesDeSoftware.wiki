@@ -176,3 +176,22 @@ Aluno: <br />
 &nbsp;&nbsp; - Digitar Nome = Jeffinha <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = "" <br />
 4. Verificar se foi retornado mensagem de erro informando aluno não encontrado.
+
+
+## 1.4 E4 - Atualizar Aluno
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                       |
+|------------|-----------------|-----------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 3.a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 6.a |
+| Cenário 04 | Fluxo Principal | Fluxo Alternativo 6.b |
+
+### Tabela de Decisão
+
+| Cenário            | 01 | 02 | 03 | 04 |
+|--------------------|----|----|----|----|
+| Nome               | Válido | Válido |
+| Registro CBJ       | Não Preenchido | Não Preenchido |
+| **Resultado**      | Aluno Cadastrado e carteira emitida | Erro: Informa que nenhum aluno foi encontrado com os dados |
