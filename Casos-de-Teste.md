@@ -32,7 +32,7 @@ Para cada Caso de Uso documentado neste projeto, existe um documento tratando os
 | CEP                | Válido | Válido | Válido |
 | Professor          | Válido | Válido | Válido |
 | Entidade           | Válido | Válido | Válido |
-| **Resultado**      | Aluno Cadastrado. Carteira emitida. | | |
+| **Resultado**      | Aluno Cadastrado e carteira emitida. | | |
 
 ### Roteiro de Teste
 
