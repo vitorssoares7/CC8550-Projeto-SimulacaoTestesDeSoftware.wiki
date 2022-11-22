@@ -1,3 +1,54 @@
 # 1. Testes de Casos de Uso
 
 Para cada Caso de Uso documentado neste projeto, existe um documento tratando os testes realizados para assegurar a correta implementação dos requisitos do produto. Para cada Caso de Uso, são detalhadas Tabelas de cenário, Tabelas de decisão e Roteiros de teste.
+
+## 1.1 E1 - Adicionar Aluno
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                       |
+|------------|-----------------|-----------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 6.a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 6.b |
+
+### Tabela de Decisão
+
+| Cenário            | 01 | 02 | 03 |
+|--------------------|----|----|----|
+| Nome               | Válido | Válido | Válido |
+| Registro CBJ       | Válido | Válido | Válido |
+| CPF                | Válido | Válido | Válido |
+| E-mail             | Válido | Válido | Válido |
+| Data de Nascimento | Válido | Válido | Válido |
+| RG                 | Válido | Válido | Válido |
+| Órgão Expedidor    | Válido | Válido | Válido |
+| Fone 1             | Válido | Válido | Válido |
+| Fone 2             | Válido | Válido | Válido |
+| Rua                | Válido | Válido | Válido |
+| Número             | Válido | Válido | Válido |
+| Bairro             | Válido | Válido | Válido |
+| Cidade             | Válido | Válido | Válido |
+| Estado             | Válido | Válido | Válido |
+| CEP                | Válido | Válido | Válido |
+| Professor          | Válido | Válido | Válido |
+| Entidade           | Válido | Válido | Válido |
+| **Resultado**      | Aluno Cadastrado. Carteira emitida. | | |
+
+### Roteiro de Teste
+
+#### Cenário 01
+
+1. Garantir que o sistema esteja na tela inicial
+2. Selecionar a opção “Cadastrar Aluno” do sistema
+3. Após o formulário de cadastro de aluno abrir: <br />
+&nbsp;&nbsp; - Verificar se os campos estão vazios <br />
+&nbsp;&nbsp; - Digitar Nome = Vitorio Lotto <br />
+&nbsp;&nbsp; - Digitar Registro CBJ = 164 <br />
+&nbsp;&nbsp; - Digitar CPF = 841.572.150-10 <br />
+&nbsp;&nbsp; - Digitar E-mail = vitorio.lotto@gmail.com <br />
+&nbsp;&nbsp; - Digitar Data de Nascimento = 15/12/2022 <br />
+&nbsp;&nbsp; - Digitar RG = 18.889.037-3 <br />
+&nbsp;&nbsp; - Digitar Órgão Expedidor = SSP <br />
+&nbsp;&nbsp; - Digitar Fone 1 = 11 992366841 <br />
+&nbsp;&nbsp; - Digitar Fone 2 = 11 941773398 <br />
+&nbsp;&nbsp; - Digitar Fone 2 = 11 941773398 <br />
