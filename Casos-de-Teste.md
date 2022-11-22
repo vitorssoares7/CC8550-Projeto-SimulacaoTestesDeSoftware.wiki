@@ -36,11 +36,7 @@ Para cada Caso de Uso documentado neste projeto, existe um documento tratando os
 
 ### Roteiro de Teste
 
-Considerar que há pelo menos um cadastro de aluno, um cadastro de Professor e um cadastro de Entidade nos roteiros de teste:
-
-Aluno: <br />
-&nbsp;&nbsp; - Nome = Jefferson Tomiatti <br />
-&nbsp;&nbsp; - Registro CBJ = 103 <br /><br />
+Considerar que há pelo menos um cadastro de Professor e um cadastro de Entidade nos roteiros de teste:
 
 Professor: <br />
 &nbsp;&nbsp; - Nome = Kleginaldo Rossi <br />
@@ -148,10 +144,16 @@ Entidade: <br />
 | Cenário            | 01 | 02 |
 |--------------------|----|----|
 | Nome               | Válido | Válido |
-| Registro CBJ       | Válido | Válido |
-| **Resultado**      | Aluno Cadastrado e carteira emitida | Erro: Informa dados inválidos e requere correção |
+| Registro CBJ       | Não Preenchido | Não Preenchido |
+| **Resultado**      | Aluno Cadastrado e carteira emitida | Erro: Informa que nenhum aluno foi encontrado com os dados |
 
 ### Roteiro de Teste
+
+Considerar que há pelo menos um cadastro de aluno nos roteiros de teste:
+
+Aluno: <br />
+&nbsp;&nbsp; - Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp; - Registro CBJ = 103 <br /><br />
 
 #### Cenário 01
 
@@ -159,24 +161,9 @@ Entidade: <br />
 2. Selecionar a opção “Cadastrar Aluno” do sistema
 3. Após o formulário de cadastro de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
-&nbsp;&nbsp; - Digitar Nome = Vitorio Lotto <br />
-&nbsp;&nbsp; - Digitar Registro CBJ = 164 <br />
-&nbsp;&nbsp; - Digitar CPF = 841.572.150-10 <br />
-&nbsp;&nbsp; - Digitar E-mail = vitorio.lotto@gmail.com <br />
-&nbsp;&nbsp; - Digitar Data de Nascimento = 15/12/2022 <br />
-&nbsp;&nbsp; - Digitar RG = 18.889.037-3 <br />
-&nbsp;&nbsp; - Digitar Órgão Expedidor = SSP <br />
-&nbsp;&nbsp; - Digitar Fone 1 = 11 992366841 <br />
-&nbsp;&nbsp; - Digitar Fone 2 = 11 941773398 <br />
-&nbsp;&nbsp; - Digitar Rua = Rua Professora Maria Losangeles Navarro <br />
-&nbsp;&nbsp; - Digitar Número = 491 <br />
-&nbsp;&nbsp; - Digitar Bairro = Parque Marajoara <br />
-&nbsp;&nbsp; - Digitar Cidade= Santo André <br />
-&nbsp;&nbsp; - Digitar Estado = São Paulo <br />
-&nbsp;&nbsp; - Digitar CEP = 09112-280 <br />
-&nbsp;&nbsp; - Digitar Professor = Kleginaldo <br />
-&nbsp;&nbsp; - Digitar Entidade = Arbos <br />
-4. Verificar se foi retornado mensagem de sucesso juntamente à carteirinha do aluno.
+&nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp; - Digitar Registro CBJ = "" <br />
+4. Verificar se foi retornado mensagem de sucesso juntamente aos dados do Aluno.
 
 
 
@@ -186,21 +173,6 @@ Entidade: <br />
 2. Selecionar a opção “Cadastrar Aluno” do sistema
 3. Após o formulário de cadastro de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
-&nbsp;&nbsp; - Digitar Nome = Vitorio Lotto <br />
-&nbsp;&nbsp; - Digitar Registro CBJ = 164 <br />
-&nbsp;&nbsp; - Digitar CPF = 453.452.345-23 <br />
-&nbsp;&nbsp; - Digitar E-mail = vitorio.lotto@gmail.com <br />
-&nbsp;&nbsp; - Digitar Data de Nascimento = 15/12/2022 <br />
-&nbsp;&nbsp; - Digitar RG = 18.889.037-3 <br />
-&nbsp;&nbsp; - Digitar Órgão Expedidor = SSP <br />
-&nbsp;&nbsp; - Digitar Fone 1 = 11 a92E66841 <br />
-&nbsp;&nbsp; - Digitar Fone 2 = 11 941773398 <br />
-&nbsp;&nbsp; - Digitar Rua = Rua Professora Maria Losangeles Navarro <br />
-&nbsp;&nbsp; - Digitar Número = 491 <br />
-&nbsp;&nbsp; - Digitar Bairro = Parque Marajoara <br />
-&nbsp;&nbsp; - Digitar Cidade= Santo André <br />
-&nbsp;&nbsp; - Digitar Estado = São Paulo <br />
-&nbsp;&nbsp; - Digitar CEP = 09112-280 <br />
-&nbsp;&nbsp; - Digitar Professor = Kleginaldo <br />
-&nbsp;&nbsp; - Digitar Entidade = Arbos <br />
-4. Verificar se foi retornada mensagem de erro com dados inválidos e pedido de correção.
+&nbsp;&nbsp; - Digitar Nome = Jeffinha <br />
+&nbsp;&nbsp; - Digitar Registro CBJ = "" <br />
+4. Verificar se foi retornado mensagem de erro informando aluno não encontrado.
