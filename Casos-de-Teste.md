@@ -51,4 +51,12 @@ Para cada Caso de Uso documentado neste projeto, existe um documento tratando os
 &nbsp;&nbsp; - Digitar Órgão Expedidor = SSP <br />
 &nbsp;&nbsp; - Digitar Fone 1 = 11 992366841 <br />
 &nbsp;&nbsp; - Digitar Fone 2 = 11 941773398 <br />
-&nbsp;&nbsp; - Digitar Fone 2 = 11 941773398 <br />
+&nbsp;&nbsp; - Digitar Rua = Rua Professora Maria Losangeles Navarro <br />
+&nbsp;&nbsp; - Digitar Número = 491 <br />
+&nbsp;&nbsp; - Digitar Bairro = Parque Marajoara <br />
+&nbsp;&nbsp; - Digitar Cidade= Santo André <br />
+&nbsp;&nbsp; - Digitar Estado = São Paulo <br />
+&nbsp;&nbsp; - Digitar CEP = 09112-280 <br />
+&nbsp;&nbsp; - Digitar Professor = Kleginaldo <br />
+&nbsp;&nbsp; - Digitar Entidade = Arbos <br />
+4. Verificar se foi retornado mensagem de sucesso juntamente à carteirinha do aluno.
