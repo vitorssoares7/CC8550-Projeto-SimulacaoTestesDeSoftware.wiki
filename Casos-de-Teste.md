@@ -552,3 +552,89 @@ Professor:
     * Digitar Nome = Klebinha
     * Digitar Registro CBJ = "" 
 5. Verificar se foi retornado mensagem de erro informando professor não encontrado.
+
+
+## 1.7 E9 - Adicionar Entidade
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                       |
+|------------|-----------------|-----------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 5.a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 5.b |
+
+### Tabela de Decisão
+
+| Cenário            | 01 | 02 | 03 |
+|--------------------|----|----|----|
+| Nome               | Válido | Válido | Válido |
+| CPNJ               | Válido | Inválido | Não preenchido|
+| Fone 1             | Válido | Inválido | Válido |
+| Fone 2             | Válido | Válido | Válido |
+| Rua                | Válido | Válido | Não preenchido |
+| Número             | Válido | Válido | Válido |
+| Bairro             | Válido | Válido | Válido |
+| Cidade             | Válido | Válido | Válido |
+| Estado             | Válido | Válido | Válido |
+| CEP                | Válido | Válido | Válido |
+| **Resultado**       | Entidade cadastrada | Erro: Informa dados inválidos e requere correção | Erro: Informa dados faltantes e requere inserção |
+
+### Roteiro de Teste
+
+#### Cenário 01
+
+1. Garantir que o sistema esteja na tela inicial
+2. Selecionar a opção “Cadastrar Entidade" do sistema
+3. Após o formulário de cadastro de entidade abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Arbos
+    * Digitar CNPJ = 26.457.545/0001-15
+    * Digitar Fone 1 = 11 992366841 
+    * Digitar Fone 2 = 11 941773398 
+    * Digitar Rua = Rua Professora Maria Losangeles Navarro 
+    * Digitar Número = 491 
+    * Digitar Bairro = Parque Marajoara 
+    * Digitar Cidade= Santo André 
+    * Digitar Estado = São Paulo 
+    * Digitar CEP = 09112-280 
+4. Verificar se foi retornado mensagem de sucesso de cadastro de entidade.
+
+
+
+#### Cenário 02
+
+1. Garantir que o sistema esteja na tela inicial
+2. Selecionar a opção “Cadastrar Entidade" do sistema
+3. Após o formulário de cadastro de entidade abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Arbos
+    * Digitar CNPJ = 26.457.545/000dfd1-15asdf
+    * Digitar Fone 1 = 11 abcd45345 
+    * Digitar Fone 2 = 11 941773398 
+    * Digitar Rua = Rua Professora Maria Losangeles Navarro 
+    * Digitar Número = 491 
+    * Digitar Bairro = Parque Marajoara 
+    * Digitar Cidade= Santo André 
+    * Digitar Estado = São Paulo 
+    * Digitar CEP = 09112-280 
+5. Verificar se foi retornada mensagem de erro com dados inválidos e pedido de correção.
+
+
+
+#### Cenário 03
+
+1. Garantir que o sistema esteja na tela inicial
+2. Selecionar a opção “Cadastrar Entidade" do sistema
+3. Após o formulário de cadastro de entidade abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Arbos
+    * Digitar CNPJ = ""
+    * Digitar Fone 1 = 11 992366841 
+    * Digitar Fone 2 = 11 941773398 
+    * Digitar Rua = ""
+    * Digitar Número = 491 
+    * Digitar Bairro = Parque Marajoara 
+    * Digitar Cidade= Santo André 
+    * Digitar Estado = São Paulo 
+    * Digitar CEP = 09112-280 
+5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
