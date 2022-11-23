@@ -268,7 +268,7 @@ Aluno:
 
 
 
-## 1.5 E5 - Adicionar Professor
+## 1.4 E5 - Adicionar Professor
 
 ### Tabela de Cenários
 
@@ -413,4 +413,88 @@ Entidade:
     * Digitar Estado = São Paulo 
     * Digitar CEP = 09112-280 
     * Selecionar Entidade = "" 
+5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
+
+
+
+## 1.5 E6 - Atualizar Professor
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                       |
+|------------|-----------------|-----------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 3.a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 6.a | 
+| Cenário 04 | Fluxo Principal | Fluxo Alternativo 6.b |
+
+
+### Tabela de Decisão
+
+| Cenário                                 | 01  | 02  | 03  | 04  |
+|-----------------------------------------|-----|-----|-----|-----|
+| Nome          | Válido | Válido         | Válido   | Não preenchido |
+| Registro CBJ  | Válido | Não preenchido | Inválido | Válido         |
+| **Resultado** | Professor atualizado | Professor atualizado | Erro: Informa dados inválidos e requere correção | Erro: Informa dados faltantes e requere inserção |
+
+
+### Roteiro de Teste
+
+Considerar que há pelo menos um cadastro de professor nos roteiros de teste:
+
+Professor: 
+* Nome = Kleber Moura
+* Registro CBJ = 123 
+
+#### Cenário 01
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que professor está cadastrado no sistema
+3. Selecionar a opção “Atualizar Professor do sistema
+4. Após o formulário de atualização de professor abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Kleber Moura
+    * Digitar Registro CBJ = 123 
+5. Verificar se foi retornada mensagem confirmando atualização do professor
+
+#### Cenário 02
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que professor está cadastrado no sistema
+3. Selecionar a opção “Atualizar Professor” do sistema
+4. Após o formulário de atualização de professor abrir: 
+    *  Verificar se os campos estão vazios 
+    *  Selecionar opção "Buscar Professor" 
+        * Após o formulário de busca de professor abrir: 
+        * Verificar se os campos estão vazios 
+        * Digitar Nome = Kleber Moura
+        * Verificar se o professor está na lista retornada 
+        * Selecionar professor encontrado 
+    * Após o formuário de atualização abrir: 
+    * Digitar Nome = Kleber Moura
+    * Selecionar opção "Atualizar Dados" 
+5. Verificar se foi retornada mensagem confirmando atualização do professor
+
+
+#### Cenário 03
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que professor está cadastrado no sistema
+3. Selecionar a opção “Atualizar Professor do sistema
+4. Após o formulário de atualização de professor abrir:
+    *  Verificar se os campos estão vazios 
+    *  Digitar Nome = Kleber Moura
+    *  Digitar Registro CBJ = aa343f 
+5. Verificar se foi retornada mensagem de erro com dados inválidos e pedido de correção.
+
+
+
+#### Cenário 04
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que professor está cadastrado no sistema
+3. Selecionar a opção “Atualizar Professor” do sistema
+4. Após o formulário de atualização de professor abrir:
+    *  Verificar se os campos estão vazios
+    *  Digitar Nome = "" 
+    *  Digitar Registro CBJ = 123
 5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
