@@ -17,12 +17,12 @@ Para cada Caso de Uso documentado neste projeto, existe um documento tratando os
 |--------------------|----|----|----|
 | Nome               | Válido | Válido | Válido |
 | Registro CBJ       | Válido | Válido | Válido |
-| CPF                | Válido | Inválido | Válido |
+| CPF                | Válido | Inválido | Não preenchido |
 | E-mail             | Válido | Válido | Válido |
 | Data de Nascimento | Válido | Válido | Válido |
-| RG                 | Válido | Válido | Não preenchido |
+| RG                 | Válido | Válido | Válido |
 | Órgão Expedidor    | Válido | Válido | Válido |
-| Fone 1             | Válido | Inválido | Válido |
+| Fone 1             | Válido | Inválido | Não preenchido 
 | Fone 2             | Válido | Válido | Válido |
 | Rua                | Válido | Válido | Válido |
 | Número             | Válido | Válido | Válido |
@@ -30,7 +30,7 @@ Para cada Caso de Uso documentado neste projeto, existe um documento tratando os
 | Cidade             | Válido | Válido | Válido |
 | Estado             | Válido | Válido | Válido |
 | CEP                | Válido | Válido | Válido |
-| Professor          | Válido | Válido | Não preenchido |
+| Professor          | Válido | Válido | Válido |
 | Entidade           | Válido | Válido | Válido |
 | **Resultado**       | Aluno Cadastrado e carteira emitida | Erro: Informa dados inválidos e requere correção | Erro: Informa dados faltantes e requere inserção |
 
