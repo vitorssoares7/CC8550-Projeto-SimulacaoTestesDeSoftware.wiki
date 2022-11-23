@@ -183,7 +183,7 @@ Aluno: <br />
 5. Verificar se foi retornado mensagem de erro informando aluno não encontrado.
 
 
-## 1.4 E4 - Atualizar Aluno
+## 1.3 E4 - Atualizar Aluno
 
 ### Tabela de Cenários
 
@@ -263,3 +263,21 @@ Aluno: <br />
 &nbsp;&nbsp; - Digitar Nome = "" <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = 103 <br />
 5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
+
+
+
+
+
+## 1.5 E5 - Adicionar Professor
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                         |
+|------------|-----------------|-------------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 4.4.a |
+| Cenário 03 | Fluxo Principal | Fluxo Alternativo 7.a   | 
+| Cenário 04 | Fluxo Principal | Fluxo Alternativo 7.b   |
+
+
+### Tabela de Decisão
+
