@@ -238,3 +238,28 @@ Aluno: <br />
 &nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
 &nbsp;&nbsp; - Selecionar opção "Atualizar Dados" <br />
 5. Verificar se foi retornada mensagem confirmando atualização do aluno
+
+
+#### Cenário 03
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que aluno está cadastrado no sistema
+3. Selecionar a opção “Atualizar Aluno” do sistema
+4. Após o formulário de atualização de aluno abrir: <br />
+&nbsp;&nbsp; - Verificar se os campos estão vazios <br />
+&nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp; - Digitar Registro CBJ = aa343f <br />
+5. Verificar se foi retornada mensagem de erro com dados inválidos e pedido de correção.
+
+
+
+#### Cenário 04
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que aluno está cadastrado no sistema
+3. Selecionar a opção “Atualizar Aluno” do sistema
+4. Após o formulário de atualização de aluno abrir: <br />
+&nbsp;&nbsp; - Verificar se os campos estão vazios <br />
+&nbsp;&nbsp; - Digitar Nome = "" <br />
+&nbsp;&nbsp; - Digitar Registro CBJ = 103 <br />
+5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
