@@ -148,7 +148,7 @@ Entidade:
 |--------------------|----|----|
 | Nome               | Válido | Válido |
 | Registro CBJ       | Não Preenchido | Não Preenchido |
-| **Resultado**       | Aluno Cadastrado e carteira emitida | Erro: Informa que nenhum aluno foi encontrado com os dados |
+| **Resultado**       | Aluno encontrado | Erro: Informa que nenhum aluno foi encontrado com os dados |
 
 ### Roteiro de Teste
 
@@ -498,3 +498,57 @@ Professor:
     *  Digitar Nome = "" 
     *  Digitar Registro CBJ = 123
 5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
+
+
+
+
+
+
+
+## 1.6 E8 - Buscar Professor
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                       |
+|------------|-----------------|-----------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 4.a |
+
+### Tabela de Decisão
+
+| Cenário            | 01 | 02 |
+|--------------------|----|----|
+| Nome               | Válido | Válido |
+| Registro CBJ       | Não Preenchido | Não Preenchido |
+| **Resultado**      | Professor encontrado | Erro: Informa que nenhum professor foi encontrado com os dados |
+
+### Roteiro de Teste
+
+Considerar que há pelo menos um cadastro de professor nos roteiros de teste:
+
+Professor: 
+* Nome = Kleber Moura
+* Registro CBJ = 123 
+
+#### Cenário 01
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que professor está cadastrado no sistema
+3. Selecionar a opção “Buscar Professor” do sistema
+4. Após o formulário de busca de professor abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Kleber Moura
+    * Digitar Registro CBJ = "" 
+5. Verificar se foi retornado mensagem de sucesso juntamente aos dados do Professor.
+
+
+
+#### Cenário 02
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que professor está cadastrado no sistema
+3. Selecionar a opção “Buscar Professor” do sistema
+4. Após o formulário de busca de professor abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Klebinha
+    * Digitar Registro CBJ = "" 
+5. Verificar se foi retornado mensagem de erro informando professor não encontrado.
