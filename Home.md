@@ -24,3 +24,7 @@ Vitor Soares - 22.119.043-2
 ## Detalhamento de Casos de Uso
 
 [Formulário](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Formul%C3%A1rio-casos-de-uso)
+
+## Teste
+
+[Casos de Teste](https://github.com/vitorssoares7/CC8550-Projeto-SimulacaoTestesDeSoftware/wiki/Casos-de-Teste)
