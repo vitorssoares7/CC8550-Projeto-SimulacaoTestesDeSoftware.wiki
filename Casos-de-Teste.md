@@ -719,3 +719,52 @@ Entidade:
     *  Digitar Nome = "" 
     *  Digitar CNPJ = 26.457.545/0001-15 
 5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
+
+
+## 1.9 E12 - Buscar Entidade
+
+### Tabela de Cenários
+
+| Cenário 01 | Fluxo Principal |                       |
+|------------|-----------------|-----------------------|
+| Cenário 02 | Fluxo Principal | Fluxo Alternativo 4.a |
+
+### Tabela de Decisão
+
+| Cenário            | 01 | 02 |
+|--------------------|----|----|
+| Nome               | Válido | Válido |
+| CNPJ               | Não Preenchido | Não Preenchido |
+| **Resultado**      | Entidade encontrada | Erro: Informa que nenhum aluno foi encontrado com os dados |
+
+### Roteiro de Teste
+
+Considerar que há pelo menos um cadastro de entidade nos roteiros de teste:
+
+Entidade: 
+* Nome = Arbos
+* CNPJ = 26.457.545/0001-15 
+
+#### Cenário 01
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que entidade está cadastrada no sistema
+3. Selecionar a opção “Buscar Entidade" do sistema
+4. Após o formulário de busca de entidade abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Arbos
+    * Digitar CNPJ = "" 
+5. Verificar se foi retornado mensagem de sucesso juntamente aos dados da Entidade.
+
+
+
+#### Cenário 02
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que entidade está cadastrada no sistema
+3. Selecionar a opção “Buscar Entidade" do sistema
+4. Após o formulário de busca de entidade abrir: 
+    * Verificar se os campos estão vazios 
+    * Digitar Nome = Arvores 
+    * Digitar CNPJ = "" 
+5. Verificar se foi retornado mensagem de erro informando entidade não encontrada.
