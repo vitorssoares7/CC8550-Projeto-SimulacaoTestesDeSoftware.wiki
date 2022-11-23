@@ -22,7 +22,7 @@ Para cada Caso de Uso documentado neste projeto, existe um documento tratando os
 | Data de Nascimento | Válido | Válido | Válido |
 | RG                 | Válido | Válido | Válido |
 | Órgão Expedidor    | Válido | Válido | Válido |
-| Fone 1             | Válido | Inválido | Não preenchido 
+| Fone 1             | Válido | Inválido | Válido |
 | Fone 2             | Válido | Válido | Válido |
 | Rua                | Válido | Válido | Válido |
 | Número             | Válido | Válido | Válido |
@@ -87,7 +87,7 @@ Entidade:
     * Digitar Data de Nascimento = 15/12/2022 
     * Digitar RG = 18.889.037-3 
     * Digitar Órgão Expedidor = SSP 
-    * Digitar Fone 1 = 11 a92E66841 
+    * Digitar Fone 1 = 11 992366841 
     * Digitar Fone 2 = 11 941773398 
     * Digitar Rua = Rua Professora Maria Losangeles Navarro 
     * Digitar Número = 491 
