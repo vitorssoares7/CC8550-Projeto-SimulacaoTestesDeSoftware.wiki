@@ -281,3 +281,31 @@ Aluno: <br />
 
 ### Tabela de Decisão
 
+| Cenário                                 | 01  | 02  | 03  | 04  |
+|-----------------------------------------|-----|-----|-----|-----|
+| Professor já possui registro como Aluno | Sim | Não | Não | Não |
+| Nome               | Válido | Válido | Válido | Válido |
+| Registro CBJ       | Válido | Válido | Válido | Válido |
+| CPF                | Válido | Válido | Inválido | Válido |
+| E-mail             | Válido | Válido | Válido | Válido |
+| Data de Nascimento | Válido | Válido | Válido | Válido |
+| RG                 | Válido | Válido | Válido | Não preenchido |
+| Órgão Expedidor    | Válido | Válido | Válido | Válido |
+| Fone 1             | Válido | Válido | Inválido | Válido |
+| Fone 2             | Válido | Válido | Válido | Válido |
+| Rua                | Válido | Válido | Válido | Válido |
+| Número             | Válido | Válido | Válido | Válido |
+| Bairro             | Válido | Válido | Válido | Válido |
+| Cidade             | Válido | Válido | Válido | Válido |
+| Estado             | Válido | Válido | Válido | Válido |
+| CEP                | Válido | Válido | Válido | Válido |
+| Entidade           | Válido | Válido | Válido | Não preenchido |
+| **Resultado**      | Professor Cadastrado | Professor Cadastrado | Erro: Informa dados inválidos e requere correção | Erro: Informa dados faltantes e requere inserção |
+
+
+### Roteiro de Teste
+
+Considerar que há pelo menos um cadastro de Entidade nos roteiros de teste:
+
+Entidade: <br />
+&nbsp;&nbsp; - Nome = Arbos <br />
