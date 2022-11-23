@@ -48,8 +48,9 @@ Entidade: <br />
 #### Cenário 01
 
 1. Garantir que o sistema esteja na tela inicial
-2. Selecionar a opção “Cadastrar Aluno” do sistema
-3. Após o formulário de cadastro de aluno abrir: <br />
+2. Garantir que ambos professor e entidade estejam cadastrados corretamente
+3. Selecionar a opção “Cadastrar Aluno” do sistema
+4. Após o formulário de cadastro de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
 &nbsp;&nbsp; - Digitar Nome = Vitorio Lotto <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = 164 <br />
@@ -68,15 +69,16 @@ Entidade: <br />
 &nbsp;&nbsp; - Digitar CEP = 09112-280 <br />
 &nbsp;&nbsp; - Digitar Professor = Kleginaldo <br />
 &nbsp;&nbsp; - Digitar Entidade = Arbos <br />
-4. Verificar se foi retornado mensagem de sucesso juntamente à carteirinha do aluno.
+5. Verificar se foi retornado mensagem de sucesso juntamente à carteirinha do aluno.
 
 
 
 #### Cenário 02
 
 1. Garantir que o sistema esteja na tela inicial
-2. Selecionar a opção “Cadastrar Aluno” do sistema
-3. Após o formulário de cadastro de aluno abrir: <br />
+2. Garantir que ambos professor e entidade estejam cadastrados corretamente
+3. Selecionar a opção “Cadastrar Aluno” do sistema
+4. Após o formulário de cadastro de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
 &nbsp;&nbsp; - Digitar Nome = Vitorio Lotto <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = 164 <br />
@@ -95,15 +97,16 @@ Entidade: <br />
 &nbsp;&nbsp; - Digitar CEP = 09112-280 <br />
 &nbsp;&nbsp; - Digitar Professor = Kleginaldo <br />
 &nbsp;&nbsp; - Digitar Entidade = Arbos <br />
-4. Verificar se foi retornada mensagem de erro com dados inválidos e pedido de correção.
+5. Verificar se foi retornada mensagem de erro com dados inválidos e pedido de correção.
 
 
 
 #### Cenário 03
 
 1. Garantir que o sistema esteja na tela inicial
-2. Selecionar a opção “Cadastrar Aluno” do sistema
-3. Após o formulário de cadastro de aluno abrir: <br />
+2. Garantir que ambos professor e entidade estejam cadastrados corretamente
+3. Selecionar a opção “Cadastrar Aluno” do sistema
+4. Após o formulário de cadastro de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
 &nbsp;&nbsp; - Digitar Nome = Vitorio Lotto <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = 164 <br />
@@ -122,7 +125,7 @@ Entidade: <br />
 &nbsp;&nbsp; - Digitar CEP = 09112-280 <br />
 &nbsp;&nbsp; - Digitar Professor = "" <br />
 &nbsp;&nbsp; - Digitar Entidade = Arbos <br />
-4. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
+5. Verificar se foi retornada mensagem de erro com dados faltantes e pedido de inserção.
 
 
 
@@ -158,24 +161,26 @@ Aluno: <br />
 #### Cenário 01
 
 1. Garantir que o sistema esteja na tela inicial
-2. Selecionar a opção “Cadastrar Aluno” do sistema
-3. Após o formulário de cadastro de aluno abrir: <br />
+2. Garantir que aluno está cadastrado no sistema
+3. Selecionar a opção “Buscar Aluno” do sistema
+4. Após o formulário de busca de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
 &nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = "" <br />
-4. Verificar se foi retornado mensagem de sucesso juntamente aos dados do Aluno.
+5. Verificar se foi retornado mensagem de sucesso juntamente aos dados do Aluno.
 
 
 
 #### Cenário 02
 
 1. Garantir que o sistema esteja na tela inicial
-2. Selecionar a opção “Cadastrar Aluno” do sistema
-3. Após o formulário de cadastro de aluno abrir: <br />
+2. Garantir que aluno está cadastrado no sistema
+3. Selecionar a opção “Buscar Aluno” do sistema
+4. Após o formulário de busca de aluno abrir: <br />
 &nbsp;&nbsp; - Verificar se os campos estão vazios <br />
 &nbsp;&nbsp; - Digitar Nome = Jeffinha <br />
 &nbsp;&nbsp; - Digitar Registro CBJ = "" <br />
-4. Verificar se foi retornado mensagem de erro informando aluno não encontrado.
+5. Verificar se foi retornado mensagem de erro informando aluno não encontrado.
 
 
 ## 1.4 E4 - Atualizar Aluno
@@ -192,6 +197,44 @@ Aluno: <br />
 
 | Cenário            | 01 | 02 | 03 | 04 |
 |--------------------|----|----|----|----|
-| Nome               | Válido | Válido |
-| Registro CBJ       | Não Preenchido | Não Preenchido |
-| **Resultado**      | Aluno Cadastrado e carteira emitida | Erro: Informa que nenhum aluno foi encontrado com os dados |
+| Nome               | Válido           | Válido           | Válido   | Não preenchido |
+| Registro CBJ       | Válido           | Não preenchido   | Inválido | Válido         |
+| **Resultado**      | Aluno atualizado | Aluno atualizado | Erro: Informa dados inválidos e requere correção | Erro: Informa dados faltantes e requere inserção |
+
+
+### Roteiro de Teste
+
+Considerar que há pelo menos um cadastro de aluno nos roteiros de teste:
+
+Aluno: <br />
+&nbsp;&nbsp; - Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp; - Registro CBJ = 103 <br /><br />
+
+#### Cenário 01
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que aluno está cadastrado no sistema
+3. Selecionar a opção “Atualizar Aluno” do sistema
+4. Após o formulário de atualização de aluno abrir: <br />
+&nbsp;&nbsp; - Verificar se os campos estão vazios <br />
+&nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp; - Digitar Registro CBJ = 103 <br />
+5. Verificar se foi retornada mensagem confirmando atualização do aluno
+
+#### Cenário 02
+
+1. Garantir que o sistema esteja na tela inicial
+2. Garantir que aluno está cadastrado no sistema
+3. Selecionar a opção “Atualizar Aluno” do sistema
+4. Após o formulário de atualização de aluno abrir: <br />
+&nbsp;&nbsp; - Verificar se os campos estão vazios <br />
+&nbsp;&nbsp; - Selecionar opção "Buscar Aluno" <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - Após o formulário de busca de aluno abrir: <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - Verificar se os campos estão vazios <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - Verificar se o aluno está na lista retornada <br />
+&nbsp;&nbsp;&nbsp;&nbsp; - Selecionar aluno encontrado <br />
+&nbsp;&nbsp; - Após o formuário de atualização abrir: <br />
+&nbsp;&nbsp; - Digitar Nome = Jefferson Tomiatti <br />
+&nbsp;&nbsp; - Selecionar opção "Atualizar Dados" <br />
+5. Verificar se foi retornada mensagem confirmando atualização do aluno
