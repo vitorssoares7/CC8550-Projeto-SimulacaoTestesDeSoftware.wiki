@@ -167,37 +167,8 @@ Esta seção lista todos os requisitos detalhados para FPIJ-App
 
 Este Sistema não demanda grande capacidade de processamento
 
-## 5.1 Usabilidade
-
-| Cód. do Caso de uso | Descrição |
-|---------------------|-----------|
-| E1                  |           |
-| E3                  |           |
-| E4                  |           |
-| E6                  |           |
-| E7                  |           |
-| E9                  |           |
-
-## 5.2 Confiabilidade
-
-| Cód. do Caso de uso | Descrição |
-|---------------------|-----------|
-| E1                  |           |
-| E3                  |           |
-| E4                  |           |
-| E6                  |           |
-| E7                  |           |
-
-## 5.3 Performance
-
-| Cód. do Caso de uso | Descrição |
-|---------------------|-----------|
-| E2                  |           |
-| E5                  |           |
-| E8                  |           |
-
-## 5.4 Integridade de Dados
-
-| Cód. do Caso de uso | Descrição |
-|---------------------|-----------|
-| E9                  |           |
+| Cód. do Caso de uso | Item      | Descrição |
+|---------------------|-----------|-----------|
+| E1-101              |           | Os formulários de cadastro, alteração e busca devem abrir em abas, para que o Secretário possa executar mais de uma tarefa (ex.: buscar os dados de um professor enquanto cadastra um novo aluno em outra aba) |
+| E2-101              |           | Os dados da busca feita antes da alteração devem ser passados para o formulário de alteração | 
+| E4-101              |           | Os formulários de cadastro, alteração e busca devem abrir em abas, para que o Secretário possa executar mais de uma tarefa|
